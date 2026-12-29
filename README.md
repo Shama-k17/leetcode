@@ -69,6 +69,7 @@ Created with :heart: by [LeetPush](https://github.com/husamahmud/LeetPush)
 | [0175-combine-two-tables](https://github.com/Shama-k17/leetcode/tree/master/0175-combine-two-tables) |
 | [0176-second-highest-salary](https://github.com/Shama-k17/leetcode/tree/master/0176-second-highest-salary) |
 | [0177-nth-highest-salary](https://github.com/Shama-k17/leetcode/tree/master/0177-nth-highest-salary) |
+| [0178-rank-scores](https://github.com/Shama-k17/leetcode/tree/master/0178-rank-scores) |
 | [0601-human-traffic-of-stadium](https://github.com/Shama-k17/leetcode/tree/master/0601-human-traffic-of-stadium) |
 | [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/Shama-k17/leetcode/tree/master/0602-friend-requests-ii-who-has-the-most-friends) |
 | [0607-sales-person](https://github.com/Shama-k17/leetcode/tree/master/0607-sales-person) |
